@@ -1,5 +1,9 @@
 # Handwritten Character Recognition using Convolutional Neural Networks (CNN)
 
+[![Live Demo — Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://handwritten-character-recognition-fcz3hh2iouqhvhuayse86r.streamlit.app/)
+
+**Live Web App:** https://handwritten-character-recognition-fcz3hh2iouqhvhuayse86r.streamlit.app/
+
 A complete, beginner-friendly Deep Learning project for recognizing handwritten **digits (`0–9`) and letters (`A–Z` and 11 distinct lowercase letters)** from images using a **TensorFlow / Keras CNN** trained on the official **NIST EMNIST Balanced** dataset.
 
 Developed as **Internship Task 3 (Handwritten Character Recognition)** and designed for GitHub submission, technical evaluation, local execution, and **Google Colab** GPU training.
