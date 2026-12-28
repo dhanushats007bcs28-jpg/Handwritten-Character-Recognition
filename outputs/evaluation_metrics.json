@@ -1,0 +1,79 @@
+{
+  "dataset": "EMNIST Balanced",
+  "num_classes": 47,
+  "train_samples": 101520,
+  "val_samples": 11280,
+  "test_samples": 18800,
+  "total_images": 131600,
+  "epochs_trained": 14,
+  "best_epoch": 14,
+  "best_val_accuracy": 0.89406,
+  "best_val_loss": 0.301099,
+  "test_accuracy": 0.890798,
+  "test_accuracy_pct": 89.08,
+  "test_loss": 0.310464,
+  "macro_precision": 0.891966,
+  "macro_recall": 0.890798,
+  "macro_f1": 0.890004,
+  "weighted_precision": 0.891966,
+  "weighted_recall": 0.890798,
+  "weighted_f1": 0.890004,
+  "total_params": 399919,
+  "trainable_params": 399919,
+  "training_time_seconds": 1450.22,
+  "top_confused_pairs": [
+    {
+      "actual": "F",
+      "predicted": "f",
+      "count": 148
+    },
+    {
+      "actual": "L",
+      "predicted": "1",
+      "count": 133
+    },
+    {
+      "actual": "O",
+      "predicted": "0",
+      "count": 122
+    },
+    {
+      "actual": "q",
+      "predicted": "9",
+      "count": 111
+    },
+    {
+      "actual": "f",
+      "predicted": "F",
+      "count": 107
+    },
+    {
+      "actual": "0",
+      "predicted": "O",
+      "count": 92
+    },
+    {
+      "actual": "I",
+      "predicted": "1",
+      "count": 91
+    },
+    {
+      "actual": "1",
+      "predicted": "L",
+      "count": 63
+    },
+    {
+      "actual": "L",
+      "predicted": "I",
+      "count": 59
+    },
+    {
+      "actual": "1",
+      "predicted": "I",
+      "count": 54
+    }
+  ],
+  "tensorflow_version": "2.22.1",
+  "model_path": "models/handwritten_cnn_model.keras",
+  "model_size_mb": 4.85
+}

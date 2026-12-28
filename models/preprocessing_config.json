@@ -1,0 +1,16 @@
+{
+  "dataset": "EMNIST Balanced",
+  "source_url": "https://biometrics.nist.gov/cs_links/EMNIST/gzip.zip",
+  "image_height": 28,
+  "image_width": 28,
+  "channels": 1,
+  "num_classes": 47,
+  "normalization": "divide_by_255",
+  "orientation_fix": "transpose_2d",
+  "background_polarity": "white_on_black",
+  "val_split": 0.1,
+  "random_state": 42,
+  "label_encoding": "one_hot",
+  "custom_image_box_size": 20,
+  "custom_image_centering": "center_of_mass"
+}

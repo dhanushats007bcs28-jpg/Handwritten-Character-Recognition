@@ -1,0 +1,26 @@
+# Core Deep Learning (exact versions used to train & save models/handwritten_cnn_model.keras)
+tensorflow-cpu==2.22.1; sys_platform == "linux"
+tensorflow==2.22.1; sys_platform != "linux"
+keras==3.16.0
+
+# Numerical Computing & Data Analysis
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+
+# Visualization
+matplotlib==3.11.0
+seaborn==0.13.2
+
+# Machine Learning Metrics & Splitting
+scikit-learn==1.9.0
+
+# Image Processing & Downloads
+Pillow==12.2.0
+requests==2.34.2
+
+# Interactive Web Testing Interface (uses st.echarts_chart & modern layout APIs)
+streamlit==1.69.0
+
+# Note: For running the Jupyter notebook locally, also install:
+#   pip install jupyter ipykernel ipywidgets

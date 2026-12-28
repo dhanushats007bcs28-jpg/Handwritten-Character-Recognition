@@ -1,0 +1,62 @@
+[
+  {
+    "filename": "sample_digit_0_emnist28.png",
+    "true_label": "0",
+    "true_class_id": 0,
+    "style": "white_on_black_28x28"
+  },
+  {
+    "filename": "sample_digit_3_paper.png",
+    "true_label": "3",
+    "true_class_id": 3,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_digit_7_paper.png",
+    "true_label": "7",
+    "true_class_id": 7,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_upper_A_paper.png",
+    "true_label": "A",
+    "true_class_id": 10,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_upper_B_paper.png",
+    "true_label": "B",
+    "true_class_id": 11,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_upper_G_emnist28.png",
+    "true_label": "G",
+    "true_class_id": 16,
+    "style": "white_on_black_28x28"
+  },
+  {
+    "filename": "sample_upper_R_paper.png",
+    "true_label": "R",
+    "true_class_id": 27,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_lower_a_paper.png",
+    "true_label": "a",
+    "true_class_id": 36,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_lower_e_paper.png",
+    "true_label": "e",
+    "true_class_id": 39,
+    "style": "dark_on_white_140x140"
+  },
+  {
+    "filename": "sample_lower_t_paper.png",
+    "true_label": "t",
+    "true_class_id": 46,
+    "style": "dark_on_white_140x140"
+  }
+]
